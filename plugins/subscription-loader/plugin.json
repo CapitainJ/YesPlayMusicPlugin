@@ -1,0 +1,29 @@
+{
+  "id": "subscription.loader",
+  "name": "订阅音源加载器",
+  "version": "1.0.0",
+  "description": "加载用户自行提供的 MusicFree 格式订阅源；本插件不内置、不推荐、不链接任何具体音源。",
+  "icon": "icon.png",
+  "author": "subscription-loader",
+  "minAppVersion": "3.1.0",
+  "main": "index.mjs",
+  "searchKinds": [
+    "tracks",
+    "albums",
+    "artists",
+    "playlists"
+  ],
+  "permissions": {
+    "network": [
+      "*"
+    ]
+  },
+  "settings": [
+    {
+      "key": "feed",
+      "label": "订阅源地址",
+      "help": "填写你自己的 MusicFree 格式 index.json 地址。本插件不提供默认订阅源。",
+      "default": ""
+    }
+  ]
+}
